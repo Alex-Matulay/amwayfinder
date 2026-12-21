@@ -21,15 +21,16 @@
     <p>Tell me a little about your group and how you plan rides now. I'll be in touch to set up your first route.</p>
     <div class="form-card" id="form-card">
       <!-- TALLY_FORM_ID: replace with the ID from your Tally share link (the letters after tally.so/r/) -->
-      <p id="form-soon">Sign-up opens very shortly. Please check back soon.</p>
+      <p id="form-soon">Loading the sign-up form…</p>
     </div>
+    <p class="note">Form not showing? <a href="https://tally.so/r/RWLWEl">Open it in a new page</a>.</p>
     <p class="note">I only use your details to contact you about your founding place. Ask me any time and I'll delete them.</p>
     <p class="back"><a href="index.html">← Back to the offer</a></p>
   </main>
 </div>
 <script>
   // Paste your Tally form ID between the quotes, e.g. "wMbXyz"
-  const TALLY_FORM_ID = "";
+  const TALLY_FORM_ID = "RWLWEl";
   if (TALLY_FORM_ID) {
     const card = document.getElementById("form-card");
     card.innerHTML = "";
