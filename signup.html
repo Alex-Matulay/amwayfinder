@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sign up | Ride Leader Founding Crew | AMWAYFINDER</title>
+<meta name="description" content="Claim one of 10 founding places in the AMWAYFINDER Ride Leader Founding Crew.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&amp;family=Inter:wght@400;600&amp;display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page">
+  <header class="l-top">
+    <a class="l-brand" href="index.html"><span class="mark" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120"><path d="M25 105 C25 75 95 85 90 55 C85 30 35 40 40 18" fill="none" stroke="#1F4D3A" stroke-width="9" stroke-linecap="round"/><circle cx="25" cy="105" r="9" fill="#1F4D3A"/><circle cx="40" cy="15" r="12" fill="#E8833A"/></svg></span><span><span class="am">AM</span>WAYFINDER</span></a>
+  </header>
+  <main class="signup">
+    <p class="l-eyebrow">Ride Leader Founding Crew</p>
+    <h1>Claim your founding place</h1>
+    <p>Tell me a little about your group and how you plan rides now. I'll be in touch to set up your first route.</p>
+    <div class="form-card" id="form-card">
+      <!-- TALLY_FORM_ID: replace with the ID from your Tally share link (the letters after tally.so/r/) -->
+      <p id="form-soon">Sign-up opens very shortly. Please check back soon.</p>
+    </div>
+    <p class="note">I only use your details to contact you about your founding place. Ask me any time and I'll delete them.</p>
+    <p class="back"><a href="index.html">← Back to the offer</a></p>
+  </main>
+</div>
+<script>
+  // Paste your Tally form ID between the quotes, e.g. "wMbXyz"
+  const TALLY_FORM_ID = "";
+  if (TALLY_FORM_ID) {
+    const card = document.getElementById("form-card");
+    card.innerHTML = "";
+    const frame = document.createElement("iframe");
+    frame.setAttribute("data-tally-src", "https://tally.so/embed/" + encodeURIComponent(TALLY_FORM_ID) + "?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1");
+    frame.setAttribute("loading", "lazy");
+    frame.setAttribute("width", "100%");
+    frame.setAttribute("height", "700");
+    frame.setAttribute("frameborder", "0");
+    frame.setAttribute("title", "Founding Crew sign-up form");
+    card.appendChild(frame);
+    const s = document.createElement("script");
+    s.src = "https://tally.so/widgets/embed.js";
+    s.onload = () => { if (window.Tally) window.Tally.loadEmbeds(); };
+    s.onerror = () => { frame.src = frame.getAttribute("data-tally-src"); };
+    document.body.appendChild(s);
+  }
+</script>
+</body>
+</html>

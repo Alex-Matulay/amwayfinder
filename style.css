@@ -1,0 +1,75 @@
+:root {
+  --paper: #FAF7F0;
+  --card: #FFFFFF;
+  --ink: #1F4D3A;
+  --muted: #55665D;
+  --brand: #E8833A;
+  --on-brand: #14261E;
+  --hairline: #E4DED1;
+  --display: 'Bricolage Grotesque', system-ui, -apple-system, 'Segoe UI', Arial, sans-serif;
+  --body: Inter, system-ui, -apple-system, 'Segoe UI', Arial, sans-serif;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 17px/1.6 var(--body); }
+h1, h2, h3 { margin: 0; color: var(--ink); font: 600 1em/1.15 var(--display); letter-spacing: -.02em; }
+p, figure, ul { margin: 0; }
+a { color: var(--ink); }
+.page { max-width: 1120px; margin: auto; padding: 0 16px 48px; overflow-wrap: anywhere; }
+.l-top { display: flex; align-items: center; padding: 22px 0 18px; border-bottom: 1px solid var(--hairline); }
+.l-brand { display: flex; align-items: center; gap: 12px; font: 600 18px/1.2 var(--display); text-decoration: none; }
+.am { font-weight: 800; color: #A8501A; }
+.mark { display: inline-flex; }
+.mark > svg { display: block; width: 32px; height: auto; }
+
+.offer-hero { display: flex; justify-content: space-between; align-items: flex-start; gap: 56px; padding-top: 60px; }
+.intro { flex: .95 1 0; min-width: 0; padding-top: 106px; }
+.l-eyebrow { font-size: 13px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.intro h1 { margin-top: 14px; max-width: 14ch; font-size: clamp(40px, 5.4vw, 62px); line-height: 1.02; letter-spacing: -.035em; text-wrap: balance; }
+.l-lead { max-width: 34ch; font-size: 19px; margin-top: 18px; }
+.picture { margin-top: 20px; background: var(--card); border-radius: 12px; overflow: hidden; }
+.picture > svg { display: block; width: 100%; height: auto; }
+
+.offer-column { flex: 1.05 1 0; min-width: 0; }
+.offer { width: min(100%, 465px); margin-inline: auto; border: 8px solid var(--ink); border-radius: 30px; background: var(--paper);
+  overflow: hidden; box-shadow: 0 18px 38px -28px var(--ink); font-size: 15.5px; line-height: 1.48; }
+.s-top { display: flex; align-items: center; gap: 8px; padding: 14px 22px; background: var(--card); border-bottom: 1px solid var(--hairline); font: 600 16px/1.2 var(--display); }
+.s-top .mark > svg { width: 25px; }
+.offer-body { display: grid; gap: 14px; padding: 20px 22px 24px; }
+.pitch, .get, .price { display: grid; gap: 8px; }
+.offer-name { color: var(--muted); font-size: 15px; font-weight: 600; }
+.promise { font-size: clamp(24px, 6vw, 30px); text-wrap: pretty; }
+.get h3, .price h3 { font-size: 20px; }
+.gets { display: grid; gap: 5px; list-style: none; padding: 0; }
+.gets li { display: flex; align-items: flex-start; gap: 8px; }
+.gets svg { flex: none; width: 16px; height: 16px; margin-top: 3px; color: var(--brand); }
+.price { border-top: 1px solid var(--hairline); padding-top: 12px; }
+
+.cta { display: block; padding: 13px 14px; min-height: 48px; border-radius: 10px; text-align: center;
+  background: var(--brand); color: var(--on-brand); font-weight: 600; text-decoration: none; }
+.cta:hover { text-decoration: underline; }
+.cta:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+
+/* Sign-up page */
+.signup { max-width: 640px; margin: 40px auto 0; display: grid; gap: 16px; }
+.signup h1 { font-size: clamp(32px, 5vw, 46px); line-height: 1.05; }
+.form-card { background: var(--card); border: 1px solid var(--hairline); border-radius: 16px; padding: 20px; }
+.note { font-size: 14px; color: var(--muted); }
+.back { font-size: 15px; }
+
+@media (max-width: 860px) {
+  .offer-hero { display: grid; gap: 32px; padding-top: 34px; }
+  .intro { padding: 0; }
+  .picture { max-width: 490px; }
+}
+@media (max-width: 560px) {
+  .offer-hero { gap: 20px; padding-top: 22px; }
+  .l-top { padding-block: 14px; }
+  .intro h1 { margin-top: 6px; }
+  .l-lead { font-size: 17px; line-height: 1.45; margin-top: 8px; }
+  .offer { border: 1px solid var(--hairline); border-radius: 16px; }
+  .s-top, .offer-name { display: none; }
+  .offer-body { padding-inline: 16px; }
+  .signup { margin-top: 24px; }
+  .form-card { padding: 12px; }
+}
